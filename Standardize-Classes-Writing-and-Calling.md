@@ -12,19 +12,19 @@ O2Glob has a magic factory to make your class is more easy when you wish to call
 
 How about the properties magics? Of course there is a magic also for the class properties. With O2Glob Magic Factory you can call properties in many way.
 
-[1] Basic knowledge to instantiate a class
+[1]: Basic knowledge to instantiate a class
 ```
 $class =& Class::_init(); // equal to new Class();
 $class =& Class::get_instance(); // equal to Class::_init()
 ```
 
-[2] Standard call property technique 
+[2]: Standard call property technique 
 ```
 $class =& Class::_init();
 $class->my_non_static_property;
 $class::my_static_property;
 ```
-[3] Universal Call for static and non-static properties, is call like a method call technique
+[3]: Universal Call for static and non-static properties, is call like a method call technique
 ```
 // Init into a variable
 $class =& Class::_init();
@@ -48,8 +48,21 @@ Class::property('index','typeof'); // typeof = array | object | json | serialize
 Class::property('index','second-index','typeof');
 ```
 
-[4] Set Property Value
+[4]: Get Class Property
 ```
+Class::get('name');
+$class::get('name');
+
+Class::get('name',['index','typeof');
+$class::get('name',['index','typeof');
+
+Class::get('name',['index','sub-index','typeof');
+$class::get('name',['index','sub-index','typeof');
+```
+
+[5]: Set Class Property
+```
+Class::set($item, $value);
 $class::set($item, $value);
 $class->item = $value;
 ```
